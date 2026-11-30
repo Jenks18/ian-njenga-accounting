@@ -8,3 +8,4 @@ cd "$(dirname "$0")" || exit 1
   sed '1,/^<\/style>/d' page.html
   printf '</body>\n</html>\n'
 } > index.html
+sed -i '/claude:viewport/d' index.html
